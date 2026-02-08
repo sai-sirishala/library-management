@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Librarian Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Librarian Panel</h2>
+
+<h3>Add Book</h3>
+<form action="/add" method="post">
+    <input name="id" placeholder="Book ID" required>
+    <input name="title" placeholder="Title" required>
+    <input name="author" placeholder="Author" required>
+    <button type="submit">Add Book</button>
+</form>
+
+<h3>Issue Book</h3>
+<form action="/issue" method="post">
+    <input name="id" placeholder="Book ID" required>
+    <input name="student" placeholder="Student ID" required>
+    <button type="submit">Issue Book</button>
+</form>
+
+<h3>Return Book</h3>
+<form action="/return" method="post">
+    <input name="id" placeholder="Book ID" required>
+    <button type="submit">Return Book</button>
+</form>
+
+<br>
+<a href="/issued">View Issued Books</a>
+
+</body>
+</html>
